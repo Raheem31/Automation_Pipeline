@@ -1,0 +1,22 @@
+{
+    "materials": {
+        "wood": {
+            "density": 700,
+            "static_friction": 0.6,
+            "dynamic_friction": 0.5,
+            "restitution": 0.3
+        },
+        "steel": {
+            "density": 7800,
+            "static_friction": 0.4,
+            "dynamic_friction": 0.3,
+            "restitution": 0.1
+        },
+        "plastic": {
+            "density": 1200,
+            "static_friction": 0.5,
+            "dynamic_friction": 0.4,
+            "restitution": 0.5
+        }
+    }
+}

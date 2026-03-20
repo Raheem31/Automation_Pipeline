@@ -1,0 +1,143 @@
+PHYSICS PROPERTIES REPORT
+============================================================
+
+SM_ArmRest.usd
+----------------------------------------
+  Mesh: /World/SM_ArmRest/SM_ArmRest_LOD0/SM_ArmRest
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             161.2591 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_Corner45d.usd
+----------------------------------------
+  Mesh: /World/SM_Corner45d/SM_Corner45d_LOD0/SM_Corner45d
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             2018.1766 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_CornerEnd.usd
+----------------------------------------
+  Mesh: /World/SM_CornerEnd/SM_CornerEnd_LOD0/SM_CornerEnd
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             1583.4412 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_CornerExtension.usd
+----------------------------------------
+  Mesh: /World/SM_CornerExtension/SM_CornerExtension_LOD0/SM_CornerExtension
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             1369.4013 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_Divider.usd
+----------------------------------------
+  Mesh: /World/SM_Divider/SM_Divider_LOD0/SM_Divider
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             477.8348 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_ExtensionBack.usd
+----------------------------------------
+  Mesh: /World/SM_ExtensionBack/SM_ExtensionBack_LOD0/SM_ExtensionBack
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             1151.9284 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_ExtensionEnd.usd
+----------------------------------------
+  Mesh: /World/SM_ExtensionEnd/SM_ExtensionEnd_LOD0/SM_ExtensionEnd
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             1589.0116 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_ExtensionTable.usd
+----------------------------------------
+  Mesh: /World/SM_ExtensionTable/SM_ExtensionTable_LOD0/SM_ExtensionTable
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             822.6010 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_OttomanExtension.usd
+----------------------------------------
+  Mesh: /World/SM_OttomanExtension/SM_OttomanExtension_LOD0/SM_OttomanExtension
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             478.1632 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
+SM_SingleSeat.usd
+----------------------------------------
+  Mesh: /World/SM_SingleSeat/SM_SingleSeat_LOD0/SM_SingleSeat
+    Collision:        enabled
+    Approximation:    sdf
+    Rigid Body:       enabled
+    Mass:             1960.6302 kg (from density 700.0 kg/m3)
+    Physics Material: /World/wood_material
+    Density:          700.0 kg/m3
+    Static Friction:  0.6000000238418579
+    Dynamic Friction: 0.5
+    Restitution:      0.30000001192092896
+
+
